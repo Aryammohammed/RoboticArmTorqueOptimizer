@@ -103,5 +103,17 @@ Yes — with proper gear ratios, the same motors can lift a 2 kg payload.
 | Brushless motors (BLDC)     | Efficient and cooler operation         |
 | Smart control systems       | Dynamic load monitoring and adjustment |
 
+## 🛒 9. Where to Buy the Recommended Servos
+
+Here are links to purchase the servo motors used in this project:
+
+| Motor               | Product Page                                                                 | Approx. Price |
+|--------------------|------------------------------------------------------------------------------|---------------|
+| **Dynamixel MX-64T** | [Robotis Official Store – MX-64T](https://www.robotis.us/dynamixel-mx-64t/) | $395.89 USD   |
+| **Dynamixel MX-28T** | [Robotis Official Store – MX-28T](https://www.robotis.us/dynamixel-mx-28t/) | $285.89 USD   |
+| **MG996R (2-pack)**  | [Amazon – MG996R Servo Motor](https://www.amazon.com/dp/B0DCK462XZ)          | ~$13 USD      |
+
+> 💡 Prices may vary depending on region, seller, and availability.
+
 🎨 Designed by Aryam
 ---
